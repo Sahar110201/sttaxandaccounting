@@ -1,10 +1,14 @@
+.testP {
+    width: 70%;
+    font-size: 1rem;
+}
 .swiper {
     width: $container-lg;
     
 
 .swiper-wrapper {
     /*brings pagination down*/
-    margin-bottom: 1rem;
+    margin-bottom: 2.7rem;
     .swiper-slide {
             @include gradientBackground;
             padding: 1.5rem 2rem;

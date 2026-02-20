@@ -1,3 +1,8 @@
+.serviceP {
+  width: 69%;
+  font-size: 1rem;
+}
+
 #services {
   padding-bottom: 1rem !important;
   .container {
@@ -5,13 +10,17 @@
     grid-template-columns: repeat(3, 1fr);
     gap: 2rem;
 
+    .container {
+      grid-auto-rows: 1fr;
+    }
+
     article {
       @include gradientBackground;
       padding: 1.5rem;
       border-radius: 1rem;
       display: flex;
       gap: 1.5rem;
-      height: fit-content;
+      height: 100%;
       transition: transform 0.5s ease, filter 0.5s ease;
 
       i {

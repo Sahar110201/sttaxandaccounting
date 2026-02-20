@@ -38,7 +38,7 @@ header {
     }
 
     .container {
-        margin-top: 3rem;
+        margin-top: 2.5rem;
         display: grid;
         grid-template-columns: 46% 46%;
         gap: 8%;
@@ -59,7 +59,7 @@ header {
             p {
                 margin: 1rem 0 2rem;
                 color: $light-color;
-                font-size: 1.1rem;
+                font-size: 1rem;
                 text-align: left;
             }
             a.btn {
